@@ -2,6 +2,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import ArticleBackButton from "@/app/components_habla/ArticleBackButton";
 import EstudioAbiertoDownloadCard from "@/app/components_habla/EstudioAbiertoDownloadCard";
+import EstudioAbiertoIaChart from "@/app/components_habla/EstudioAbiertoIaChart";
 import Footer from "@/app/components_habla/Footer";
 import JsonLd from "@/app/components_habla/JsonLd";
 import Navbar from "@/app/components_habla/Navbar";
@@ -77,6 +78,10 @@ const ServicesCtaSection = () => (
 const ArticleContent = ({ blocks }) => (
   <div className="prose prose-lg max-w-none">
     {blocks.map((block, index) => {
+      if (block.type === "chart") {
+        return <EstudioAbiertoIaChart key={block.chart} chart={block.chart} />;
+      }
+
       if (block.type === "heading") {
         return (
           <h2

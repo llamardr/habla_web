@@ -1,0 +1,237 @@
+.figure {
+  --ink: #000;
+  --blue: #006af0;
+  --lime: #ebff7d;
+  --cream: #fcf5e9;
+  --muted: #57534b;
+  --number-font: var(--font-study-archivo), sans-serif;
+  container-type: inline-size;
+  margin: 28px 0 32px;
+  color: var(--ink);
+  font: 400 16px/1.25 var(--font-study-instrument), system-ui, sans-serif;
+}
+
+.chart {
+  display: grid;
+  gap: 12px;
+}
+
+.figure[data-study-chart="emotions"] .chart {
+  max-width: 390px;
+  margin-inline: auto;
+  gap: 8px;
+}
+
+.question {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.legend li {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  flex: none;
+  background: var(--fill);
+}
+
+.treemap {
+  container-type: inline-size;
+  position: relative;
+  aspect-ratio: 100/78;
+}
+
+.tile {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  border: 2px solid transparent;
+  border-radius: 11px;
+  padding: clamp(4px, 2cqw, 12px);
+  background: var(--fill);
+  background-clip: padding-box;
+  color: var(--text, var(--cream));
+}
+
+.tileLabel {
+  font-size: clamp(9px, 2.6cqw, 14px);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.tileValue {
+  font: 400 clamp(12px, 5cqw, 26px)/1.05 var(--number-font);
+}
+
+.interest { --fill: var(--blue); }
+.curiosity { --fill: #3d8bf7; }
+.enthusiasm { --fill: #7db2fa; --text: var(--ink); }
+.hope { --fill: #b5d3fc; --text: var(--ink); }
+.concern { --fill: var(--ink); }
+.neutral { --fill: var(--lime); --text: var(--ink); }
+.negative { --fill: #2b2b2b; }
+.fear, .skepticism { --fill: #4a4a4a; }
+
+.interest .tileValue { font-size: clamp(22px, 11cqw, 58px); }
+.curiosity .tileValue { font-size: clamp(18px, 7.5cqw, 40px); }
+.concern .tileLabel { font-size: clamp(8px, 2.5cqw, 10px); }
+.fear .tileLabel { font-size: 8px; }
+.skepticism { align-items: center; padding: 1px; }
+.skepticism .tileValue { font-size: clamp(7px, 2.7cqw, 11px); }
+
+.depthLayout {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.2fr);
+  gap: 22px;
+  align-items: center;
+}
+
+.donut {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.donut path {
+  fill: var(--fill);
+}
+
+.donut text {
+  fill: var(--text, var(--cream));
+  font: 400 15px var(--number-font);
+  text-anchor: middle;
+}
+
+.donut .agent text { font-size: 17px; }
+.search { --fill: var(--ink); }
+.task { --fill: var(--lime); --text: var(--ink); }
+.advanced { --fill: var(--blue); }
+.agent { --fill: #7db2fa; --text: var(--ink); }
+
+.levels {
+  display: grid;
+  gap: 14px;
+}
+
+.levelHeading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+}
+
+.levelHeading .swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.levelHeading b { font-weight: 600; }
+
+.levelValue {
+  margin-left: auto;
+  font: 400 15px var(--number-font);
+}
+
+.levels p {
+  margin-top: 3px;
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.toolLegend {
+  margin-left: 96px;
+  max-width: 350px;
+}
+
+.toolsTable {
+  display: grid;
+  gap: 21px;
+}
+
+.toolRow {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr) 58px 74px;
+  gap: 12px;
+  align-items: center;
+  font-size: 15px;
+}
+
+.toolRow > :nth-last-child(-n+2) {
+  text-align: right;
+  font-family: var(--number-font);
+}
+
+.toolHeader {
+  margin-top: -5px;
+  color: var(--muted);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  font-size: 11px;
+  line-height: 1.1;
+}
+
+.toolName { font-weight: 600; }
+.toolUses { color: var(--blue); }
+
+.toolBar {
+  display: flex;
+  height: 24px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #efe6d3;
+}
+
+.toolBar span { background: var(--fill); }
+.mainTool { --fill: var(--blue); }
+.secondaryTool { --fill: #a9cbfa; }
+.formerTool { --fill: #d9d3c7; }
+
+@container (max-width: 460px) {
+  .depthLayout {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .donut {
+    width: min(100%, 280px);
+    margin-inline: auto;
+  }
+
+  .toolLegend { margin-left: 0; }
+  .toolsTable { gap: 13px; }
+
+  .toolRow {
+    grid-template-columns: 69px minmax(0, 1fr) 41px 48px;
+    gap: 7px;
+    font-size: 12px;
+  }
+
+  .toolHeader { font-size: 9px; }
+  .toolBar { height: 19px; }
+}
+
+@container (max-width: 320px) {
+  .tile { padding: 3px; }
+  .tileLabel { font-size: 8px; }
+  .skepticism { padding: 1px; }
+}

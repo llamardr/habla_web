@@ -57,6 +57,10 @@ export const estudioAbiertoIaArticle = {
       "text": "La desconfianza no se traduce en rechazo. El clima general es positivo: el 72% solo marca emociones positivas y la más frecuente es el interés por aprender a usarla mejor (57%). La excepción es la Gen Z: el 34% siente preocupación, nervios, confusión o miedo, frente al 14% de los Millennials y el 19% de la Gen X. Su temor distintivo es perder el criterio propio: el 42% teme dejar de pensar por sí mismo, el doble que las otras generaciones (21% y 22%). La generación que más le confía es también la que más se pregunta qué le está haciendo a su forma de pensar."
     },
     {
+      "type": "chart",
+      "chart": "emotions"
+    },
+    {
       "type": "heading",
       "text": "Primero le pregunta a la IA, después decide"
     },
@@ -117,12 +121,20 @@ export const estudioAbiertoIaArticle = {
       "text": "Otro tercio (33%) ya la tiene metida en su día a día: le pasa archivos, le da contexto y le corrige hasta que quede. Solo el 5% la pone a trabajar sola, con asistentes, agentes o automatizaciones que ejecutan tareas sin que la persona intervenga en cada paso. La brecha generacional es marcada: el 59% de los Gen Z usa la IA de forma avanzada o con agentes, frente al 34% de los Millennials y el 22% de la Gen X, donde casi la mitad (45%) todavía la usa como un buscador."
     },
     {
+      "type": "chart",
+      "chart": "depth"
+    },
+    {
       "type": "paragraph",
       "text": "La profundidad también se ve en el bolsillo. El 32% paga al menos una herramienta, otro 7% accede a una versión paga a través de su empresa y el 61% usa solo versiones gratuitas. Paga de su bolsillo el 46% de los Gen Z, frente al 20% de la Gen X. Y el pago crece con el nivel de uso: tiene una versión paga solo el 22% de quienes la usan como un buscador, y la gran mayoría de quienes trabajan con agentes."
     },
     {
       "type": "paragraph",
       "text": "El mercado, además, es multiherramienta. ChatGPT domina (la usa el 90% y es la principal para el 62%), pero el 86% combina dos o más IAs. Gemini ya llega al 76% de los usuarios y Meta AI, integrada en WhatsApp, al 44%. Más atrás aparecen Claude (31%), Copilot (22%), Perplexity (10%), DeepSeek (9%) y Grok (8%). En pago, ChatGPT también lidera (22%), seguido de Gemini (11%) y Claude (7%)."
+    },
+    {
+      "type": "chart",
+      "chart": "tools"
     },
     {
       "type": "heading",
