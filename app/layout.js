@@ -1,6 +1,7 @@
 import localFont from "next/font/local";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Toaster } from "react-hot-toast";
 import AnalyticsAttributionTracker from "./components_habla/AnalyticsAttributionTracker";
 import JsonLd from "./components_habla/JsonLd";
@@ -213,6 +214,7 @@ export default function RootLayout({ children }) {
         </div>
         <AnalyticsAttributionTracker />
         <Analytics />
+        <SpeedInsights />
         {children}
       </body>
     </html>
